@@ -1,0 +1,2 @@
+[parent] created child PID=23720
+[parent] child 23720 exited with status 42
